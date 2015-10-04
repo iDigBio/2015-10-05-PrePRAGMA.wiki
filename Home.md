@@ -39,4 +39,5 @@ Materials for this workshop are available on GitHub
 https://github.com/iDigBio/2015-10-05-PrePRAGMA-OpenRefine-ecology
 * OpenRefine: 
 https://github.com/iDigBio/2015-10-05-PrePRAGMA-OpenRefine-ecology
-
+* Some content and examples from Reproducible Research:
+http://reproducible-science-curriculum.github.io/2015-06-01-reproducible-science-idigbio/
