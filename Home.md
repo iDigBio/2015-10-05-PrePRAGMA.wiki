@@ -36,7 +36,7 @@ install.packages("ridigbio")
 Materials for this workshop are available on GitHub
 
 * Spreadsheets: 
-https://github.com/iDigBio/2015-10-05-PrePRAGMA-OpenRefine-ecology
+https://github.com/iDigBio/2015-10-05-PrePRAGMA-spreadsheet-ecology-lesson
 * OpenRefine: 
 https://github.com/iDigBio/2015-10-05-PrePRAGMA-OpenRefine-ecology
 * Some content and examples from Reproducible Research:
