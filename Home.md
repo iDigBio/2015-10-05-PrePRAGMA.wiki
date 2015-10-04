@@ -10,6 +10,13 @@
 ### Setup and Software Installation
 In order to follow the materials here, you will need to have a computer with:
 
+1. R Studio Desktop (free) 0.99.484
+1. R 3.2.2
+1. Spreadsheet software (either LibreOffice or Microsoft Excel)
+1. Java 8
+1. OpenRefine 2.5
+1. Firefox with Java plugin
+
 Once R Studio is installed, you can run the following commands to install the needed R packages:
 
 ```R
@@ -25,5 +32,4 @@ install.packages("ridigbio")
 ### Surveys
 
 ## Workshop Materials
-
 
