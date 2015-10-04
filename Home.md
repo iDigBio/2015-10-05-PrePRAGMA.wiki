@@ -12,7 +12,7 @@ In order to follow the materials here, you will need to have a computer with:
 
 Once R Studio is installed, you can run the following commands to install the needed R packages:
 
-```
+```R
 install.packages("devtools")
 install.packages("jsonlite")
 install.packages("grid")
