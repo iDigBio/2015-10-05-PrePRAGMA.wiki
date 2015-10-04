@@ -34,9 +34,10 @@ install.packages("ridigbio")
 ## Workshop Materials
 
 Materials for this workshop are available on GitHub
+* Download [data for spreadsheet skills](https://github.com/iDigBio/2015-10-05-PrePRAGMA-spreadsheet-ecology-lesson/blob/fix-repo-name/data/biology/survey_data_tabs.xls)
 * Spreadsheets: 
 https://github.com/iDigBio/2015-10-05-PrePRAGMA-spreadsheet-ecology-lesson
-* [Open Refine dataset](https://github.com/iDigBio/2015-10-05-PrePRAGMA-spreadsheet-ecology-lesson/blob/fix-repo-name/data/biology/subset_seasia_gbif_withIssues.txt)
+* Download [Open Refine dataset](https://github.com/iDigBio/2015-10-05-PrePRAGMA-spreadsheet-ecology-lesson/blob/fix-repo-name/data/biology/subset_seasia_gbif_withIssues.txt)
 * OpenRefine: 
 https://github.com/iDigBio/2015-10-05-PrePRAGMA-OpenRefine-ecology
 * Some content and examples from Reproducible Research:
