@@ -45,7 +45,7 @@ http://reproducible-science-curriculum.github.io/2015-06-01-reproducible-science
 
 ## References for Further Reading
 
-* [Ten Simple Rules for the Care and Feeding of Scientific Data.](http://www.ploscompbiol.org/article/info%3Adoi%2F10.1371%2Fjournal.pcbi.1003542). Goodman et al  
+* [Ten Simple Rules for the Care and Feeding of Scientific Data.](http://www.ploscompbiol.org/article/info%3Adoi%2F10.1371%2Fjournal.pcbi.1003542) Goodman et al  
 * [Code and Data for the Social Sciences: A Practitioner's Guide](http://faculty.chicagobooth.edu/matthew.gentzkow/research/CodeAndData.pdf). Matthew Gentzkow, Jesse M. Shapiro Chicago Booth and NBER March 10,2014  
 * [Nine simple ways to make it easier to (re)use your data](http://dx.doi.org/10.4033/iee.2013.6b.6.f). White et al.  
 * You want to learn SQL independently? Try [Head First SQL](http://www.headfirstlabs.com/books/hfsql/)  
