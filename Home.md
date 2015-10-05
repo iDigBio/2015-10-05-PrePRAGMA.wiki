@@ -3,12 +3,17 @@
 
 ## General Information
 
+This workshop is a mix of new and existing materials customized to provide participants with an overview of the Data Carpentry material. The focus is on preparing participants to participate in the Lifemapper training on day 3 of the workshop.
+
 ### Planning Team
+
+**Instructors**: Deb Paul, Matthew Collins
+**Helpers**: Amiee Stewart, Nadya Williams
 
 ## Logistics
 
 ### Setup and Software Installation
-In order to follow the materials here, you will need to have a computer with:
+In order to follow the materials here, you will need to have a computer with the following software. The computers in the lab should already have these installed:
 
 1. R Studio Desktop (free) 0.99.484
 1. R 3.2.2
@@ -22,9 +27,6 @@ Once R Studio is installed, you can run the following commands to install the ne
 ```R
 install.packages("devtools")
 install.packages("jsonlite")
-install.packages("grid")
-install.packages("ggplot2")
-install.packages("gridExtra")
 install.packages("ridigbio")
 ```
 
@@ -41,6 +43,8 @@ https://github.com/iDigBio/2015-10-05-PrePRAGMA-spreadsheet-ecology-lesson
 https://github.com/iDigBio/2015-10-05-PrePRAGMA-OpenRefine-ecology
 * Some content and examples from Reproducible Research:
 http://reproducible-science-curriculum.github.io/2015-06-01-reproducible-science-idigbio/
+* Web APIS:
+
 
 ## References for Further Reading
 
