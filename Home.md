@@ -50,4 +50,5 @@ http://reproducible-science-curriculum.github.io/2015-06-01-reproducible-science
 * You want to learn SQL independently? Try [Head First SQL](http://www.headfirstlabs.com/books/hfsql/)  
 * [Head First Excel](http://shop.oreilly.com/product/9780596807702.do), O'Reilly  
 * Check out [DataONE](https://www.dataone.org/) They've got a great Software Tools Catalog
-
+* [Biocode Field Information Management System](http://biscicol.org/biocode-fims/)
+* [Darwin Core Terms: a quick reference guide](http://rs.tdwg.org/dwc/terms/) 
