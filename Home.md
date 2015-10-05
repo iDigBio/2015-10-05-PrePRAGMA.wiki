@@ -25,7 +25,6 @@ install.packages("jsonlite")
 install.packages("grid")
 install.packages("ggplot2")
 install.packages("gridExtra")
-install.packages("rnoaa")
 install.packages("ridigbio")
 ```
 
