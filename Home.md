@@ -48,6 +48,8 @@ http://idigbio.github.io/2015-10-05-PrePRAGMA/apis.html
 * Data APIs and ridigbio in R
 http://idigbio.github.io/2015-10-05-PrePRAGMA/getting_data.html
 
+* [Spatial Data Concepts] (Spatial-Data-Concepts)
+* [Species Distribution Modeling] (Species-Distribution-Modeling)
 * [Lifemapper in QGIS] (Lifemapper-in-QGIS)
 
 ## References for Further Reading
