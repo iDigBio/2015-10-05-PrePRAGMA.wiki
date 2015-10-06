@@ -7,8 +7,7 @@ This workshop is a mix of new and existing materials customized to provide parti
 
 ### Planning Team
 
-**Instructors**: Deb Paul, Matthew Collins
-**Helpers**: Aimee Stewart, Nadya Williams
+**Instructors**: Deb Paul, Matthew Collins, Aimee Stewart, Nadya Williams, Reed Beaman
 
 ## Logistics
 
@@ -21,6 +20,7 @@ In order to follow the materials here, you will need to have a computer with the
 1. Java 8
 1. OpenRefine 2.5
 1. Firefox with Java plugin
+1. QGIS
 
 Once R Studio is installed, you can run the following commands to install the needed R packages:
 
@@ -48,7 +48,7 @@ http://reproducible-science-curriculum.github.io/2015-06-01-reproducible-science
 http://idigbio.github.io/2015-10-05-PrePRAGMA/apis.html
 * Data APIs and ridigbio in R
 http://idigbio.github.io/2015-10-05-PrePRAGMA/getting_data.html
-
+*******
 * [Spatial Data Concepts and QGIS Intro] (Spatial-Data-Concepts-and-QGIS-Intro)
 * [Species Distribution Modeling] (Species-Distribution-Modeling)
 * [Lifemapper in QGIS] (Lifemapper-in-QGIS)
