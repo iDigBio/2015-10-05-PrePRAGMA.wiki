@@ -8,7 +8,7 @@ This workshop is a mix of new and existing materials customized to provide parti
 ### Planning Team
 
 **Instructors**: Deb Paul, Matthew Collins
-**Helpers**: Amiee Stewart, Nadya Williams
+**Helpers**: Aimee Stewart, Nadya Williams
 
 ## Logistics
 
