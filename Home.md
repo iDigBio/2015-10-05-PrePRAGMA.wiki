@@ -48,6 +48,8 @@ http://idigbio.github.io/2015-10-05-PrePRAGMA/apis.html
 * Data APIs and ridigbio in R
 http://idigbio.github.io/2015-10-05-PrePRAGMA/getting_data.html
 
+* [Lifemapper in QGIS] (Lifemapper-in-QGIS)
+
 ## References for Further Reading
 
 * [Ten Simple Rules for the Care and Feeding of Scientific Data.](http://www.ploscompbiol.org/article/info%3Adoi%2F10.1371%2Fjournal.pcbi.1003542) Goodman et al  
