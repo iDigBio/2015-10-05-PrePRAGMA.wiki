@@ -48,7 +48,9 @@ http://reproducible-science-curriculum.github.io/2015-06-01-reproducible-science
 http://idigbio.github.io/2015-10-05-PrePRAGMA/apis.html
 * Data APIs and ridigbio in R
 http://idigbio.github.io/2015-10-05-PrePRAGMA/getting_data.html
+
 *******
+
 * [Spatial Data Concepts and QGIS Intro] (Spatial-Data-Concepts-and-QGIS-Intro)
 * [Species Distribution Modeling] (Species-Distribution-Modeling)
 * [Lifemapper in QGIS] (Lifemapper-in-QGIS)
