@@ -52,8 +52,12 @@ The QGIS application has several ways to do most common operations in QGIS:  fro
 
 You can modify the tools available as shortcuts by choosing the View menu item at the top of QGIS, then choosing ‘Toolbars’.  Panels will open when you begin a task for which they are appropriate, such as the ‘Identify’ function on the button bar.  If you accidentally close the listing of layers on the canvas, you can turn that on again by choosing ‘Layers’ option under Panels.
 
-### Symbolize 
+### Explore your data
  
+Symbolize:
 Either double click on the layer name or right click, then choose ‘Properties’.  
 * The **General** tab will give you name, filename, and projection information (Coordinate Reference System, CRS)
 * The **Style** tab will allow you to change symbols and colors to be displayed on the canvas
+
+Analyses: 
+The Raster and Vector menu items at the top of the application have a wide variety of tools available.  Some interesting tools under Vector are under Geoprocessing Tools.
