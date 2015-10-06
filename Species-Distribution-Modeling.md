@@ -1,1 +1,0 @@
-Species Distribution Modeling (SDM)
