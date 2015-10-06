@@ -58,3 +58,4 @@ http://idigbio.github.io/2015-10-05-PrePRAGMA/getting_data.html
 * Check out [DataONE](https://www.dataone.org/) They've got a great Software Tools Catalog
 * [Biocode Field Information Management System](http://biscicol.org/biocode-fims/)
 * [Darwin Core Terms: a quick reference guide](http://rs.tdwg.org/dwc/terms/) 
+* [A Quick Guide to Organizing Computational Biology Projects, William Stafford Noble](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424)
