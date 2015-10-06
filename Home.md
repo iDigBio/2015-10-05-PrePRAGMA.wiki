@@ -41,6 +41,7 @@ http://idigbio.github.io/2015-10-05-PrePRAGMA-spreadsheet-ecology-lesson/
 * Download [Open Refine dataset](https://github.com/iDigBio/2015-10-05-PrePRAGMA-spreadsheet-ecology-lesson/blob/fix-repo-name/data/biology/subset_seasia_gbif_withIssues.txt)
 * OpenRefine: 
 http://idigbio.github.io/2015-10-05-PrePRAGMA-OpenRefine-ecology/
+** BioVel Extension Installation Instructions - Use this link for a file to download and 
 * Some content and examples from Reproducible Research:
 http://reproducible-science-curriculum.github.io/2015-06-01-reproducible-science-idigbio/
 * Web APIS:
