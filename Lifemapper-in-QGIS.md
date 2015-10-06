@@ -22,6 +22,12 @@
 * **Model** is a formula relating species data to environmental layerset 
 * **Projection** is an application of the model onto an environmental layerset resulting in a raster map
 
+1. First, explore the species archive
+    * Click on the LM logo on the right side of the second row of the toolbar - this brings up a panel in the lower left
+    * To explore some of the contents of this instance of Lifemapper, just type in the box, to get a list of species that start with the letters you typed.  A list of scientific names of species with over 100 points is at Modeled-Southeast-Asian-Species.
+    * When you find a species, double click it to get the point layer, and a list of projections available for that species.  
+    * Double click a point layer, or projection layer to add it to the canvas on the right.  They will be automatically colored, if you do this with your own layers, you must do this by hand.
+
 1. To request an SDM experiment:
     * Choose Lifemapper (top menu) → LmSDM: Species Distribution Modeling
     * In the Perform a Lifemapper SDM Experiment dialog there are four sections:
@@ -32,7 +38,11 @@
     * In the Species Points, type in the middle box to activate auto-complete and choose a species with some points. The Lifemapper Species point set id will be filled in.  
          * Click the **layerset** icon (it looks like a stack of papers) to the right of the point set id to populate the Environmental Layer Set drop-down box with layersets matching the projection of these point data. These data may be edited in QGIS then uploaded as your own point data set
     * Now the Environmental Layer Set box shows the public and (your) user layersets with a matching projection.  Users can upload their own layers, but we will choose from the existing public layersets
-        * Choose the 'current' (Worldclim 1.4) layerset to model on, project onto that, and future climate scenarios.
+        * Choose the 'current' (Worldclim 1.4) layerset to model on, project onto that, and future climate scenarios, all calculated from change modeled by Community Climate System, Model, 4.0 (CCSM4), National Center for Atmospheric Research (NCAR) http://www.cesm.ucar.edu/models/ccsm4.0/ for the IPCC Fifth Assessment Report (2013)
+             * CCSM4-RCP4.5-2050-30sec-SEA: Predicted 2041-2060 Scenario RCP4.5 
+             * CCSM4-RCP4.5-2070-30sec-SEA: Predicted 2061-2080 Scenario RCP4.5
+             * CCSM4-RCP8.5-2050-30sec-SEA: Predicted 2041-2060 Scenario RCP8.5
+             * CCSM4-RCP8.5-2070-30sec-SEA: Predicted 2061-2080 Scenario RCP8.5
     * In the Algorithm section, choose an algorithm 
         * Advanced tab: parameters (initially filled with defaults)
     * Finally, Click the Submit Exp button
@@ -46,13 +56,16 @@
        * Calculate the min/max, then stretch the values for a better display
 
 ## Multi-species analyses - Range and Diversity
-1. Lifemapper (top menu) → LmRAD: Range and Diversity → New Experiment
+1. Create a new experiment
+    * Lifemapper (top menu) → LmRAD: Range and Diversity → New Experiment
     * Define Experiment Projection: use 4326, which is basic Geographic Projection (also known as Latitude/Longitude) 
     * Define Input Grid:  the bounding box for the Southeast Asia data is longitude 95 to 153 and latitude -11 to 21.  One degree (the map units) is a good grid cell size.
     * Add LM species distribution models,
         * Choose the Bioclim algorithm, then a scenario, either the current (Worldclim 1.4) or a future.  
         * Search for species by typing in a few letters, then hitting search.  Modeled-Southeast-Asian-Species has a list of projected species for this area with over 100 points.
         * Select a layer, then hit the **+** button to add it to the list
+   * Fill in the parameters to determine presence or absence for a species in a grid cell:
+
 
 
 * List Experiments,
@@ -173,4 +186,3 @@
 * Select your newly constructed grid
 * Click Intersect & Calculate
 * Dismiss the resulting info dialog, check back later to explore your newly constructed PAM as in Steps 10 and 11 in this document.
-
