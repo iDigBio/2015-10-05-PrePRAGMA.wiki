@@ -59,5 +59,5 @@ Either double click on the layer name or right click, then choose â€˜Propertiesâ
 * The **General** tab will give you name, filename, and projection information (Coordinate Reference System, CRS)
 * The **Style** tab will allow you to change symbols and colors to be displayed on the canvas
 
-Analyses: 
+Analyze: 
 The Raster and Vector menu items at the top of the application have a wide variety of tools available.  Some interesting tools under Vector are under Geoprocessing Tools.
