@@ -1,0 +1,1 @@
+Edit /Users/astewart/.qgis2/python/plugins/lifemapperTools/config/config.ini
