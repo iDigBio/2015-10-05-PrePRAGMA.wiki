@@ -1,5 +1,6 @@
 Edit /Users/astewart/.qgis2/python/plugins/lifemapperTools/config/config.ini
 
+## Preparation
 1. Open QGIS 
 1. Install plugin
     * Plugins (top menu) → Manage and Install Plugins …
@@ -8,18 +9,17 @@ Edit /Users/astewart/.qgis2/python/plugins/lifemapperTools/config/config.ini
     * Copy sample data from the shared drive to the local drive
 1. Sign in to Lifemapper
     * Lifemapper top menu option, choose Sign In
-You will sign in as users Workshop1 to Workshop14, same password
-Later, if you want to do your own, 
-Click sign up button lower left of dialog to open a browser (http://www.lifemapper.org/signup)
-Fill out form in browser, click Sign Up! button
-Sign in (email inactive)
-If you are a new user, the app will prompt you to create a new workspace - choose D:/ (local drive in the lab), and type a new directory; i.e. username_workspace
-Species Distribution Modeling 
-Definitions (in this context)
-An Algorithm is the statistical procedure or method for calculating a model from data inputs 
-A Model is a formula relating species data to environmental layerset 
-A Projection is an application of the model onto an environmental layerset resulting in a raster map
-Click Lifemapper (top menu) → LmSDM: Species Distribution Modeling
+    * Create a user account by clicking the **sign up** link in the left of dialog to open a browser 
+    * If you are a new user, the app will prompt you to create a new workspace - choose a local drive in the lab and  and create a new directory
+
+## Species Distribution Modeling 
+
+**Definitions (in this context)**
+* **Algorithm** is the statistical procedure or method for calculating a model from data inputs 
+* **Model** is a formula relating species data to environmental layerset 
+* **Projection** is an application of the model onto an environmental layerset resulting in a raster map
+
+1. Choose Lifemapper (top menu) → LmSDM: Species Distribution Modeling
 In the Perform a Lifemapper SDM Experiment dialog there are four sections:
 Name and Description
 Species  Points  
