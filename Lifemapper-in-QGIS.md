@@ -1,6 +1,10 @@
-Edit /Users/astewart/.qgis2/python/plugins/lifemapperTools/config/config.ini
-
 ## Preparation
+1. Edit the configuration file to point at the new Indonesian server
+    * open <user home>/.qgis2/python/plugins/lifemapperTools/config/config.ini
+    * change 2 lines starting with **ogc_service_url**, and **webservices_root** to:
+
+        ogc_service_url = http://frontpragma.cs.ui.ac.id/ogc
+        webservices_root = http://frontpragma.cs.ui.ac.id
 1. Open QGIS 
 1. Install plugin
     * Plugins (top menu) → Manage and Install Plugins …
@@ -19,18 +23,17 @@ Edit /Users/astewart/.qgis2/python/plugins/lifemapperTools/config/config.ini
 * **Model** is a formula relating species data to environmental layerset 
 * **Projection** is an application of the model onto an environmental layerset resulting in a raster map
 
-1. Choose Lifemapper (top menu) → LmSDM: Species Distribution Modeling
-In the Perform a Lifemapper SDM Experiment dialog there are four sections:
-Name and Description
-Species  Points  
-Search Lifemapper species points (populated by GBIF)
-Type in the box to activate auto-complete and choose a species with some points.  The Lifemapper Species point set id will be filled in.  
-Click the layerset icon to the left of this box to populate the Environmental Layer Set drop-down box with layersets matching the projection of these point data.
-These data may be edited in QGIS then uploaded as your own point data set
-Environmental Layer Set 
-Shows public and (your) user layersets with the same EPSG 
-Users can upload, but we will choose from existing public layersets
-Modeling for ‘current’ occurrence data will use ‘current’ climate or other environmental data (i.e. Worldclim 1.4)
+1. To request an SDM experiment:
+    * Choose Lifemapper (top menu) → LmSDM: Species Distribution Modeling
+    * In the Perform a Lifemapper SDM Experiment dialog there are four sections:
+        * Name and Description
+        * Species Points 
+        * Environmental Layer Set
+        * Algorithm 
+    * In the Species Points, type in the middle box to activate auto-complete and choose a species with some points. The Lifemapper Species point set id will be filled in.  
+    * Click the **layerset** icon (it looks like a stack of papers) to the left of this box to populate the Environmental Layer Set drop-down box with layersets matching the projection of these point data. These data may be edited in QGIS then uploaded as your own point data set
+    * Now the Environmental Layer Set box shows the public and (your) user layersets with a matching projection.  Users can upload their own layers, but we will choose from the existing public layersets
+    * Modeling for ‘current’ occurrence data will use ‘current’ climate or other environmental data (i.e. Worldclim 1.4)
 Models can be projected back onto the same current climate layerset and onto predicted future climate layersets (i.e. those produced by Global Climate Models, GCMs, for the International Panel on Climate Change)
 Layersets must have layers with identical layer ‘types’ (elevation, temp, precipitation, etc) with the same value types (inches vs centimeters, etc) and value scale (0-1 vs 0-100, etc)
 Algorithm  
