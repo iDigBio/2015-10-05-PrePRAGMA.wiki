@@ -2,9 +2,8 @@
 1. Edit the configuration file to point at the new Indonesian server
     * open <user home>/.qgis2/python/plugins/lifemapperTools/config/config.ini
     * change 2 lines starting with **ogc_service_url**, and **webservices_root** to:
-
-        ogc_service_url = http://frontpragma.cs.ui.ac.id/ogc
-        webservices_root = http://frontpragma.cs.ui.ac.id
+        > ogc_service_url = http://frontpragma.cs.ui.ac.id/ogc
+>         webservices_root = http://frontpragma.cs.ui.ac.id
 1. Open QGIS 
 1. Install plugin
     * Plugins (top menu) → Manage and Install Plugins …
