@@ -57,6 +57,17 @@
        * Calculate the min/max, then stretch the values for a better display
 
 ## Multi-species analyses - Range and Diversity
+1. First look at an existing experiment.  Logout of your account and login with astewart, password jetsons.
+   * Choose **ovenbirds** (small group of tropical birds) experiment - we can explore this easy set of data, then try a more complex experiment if there is time.
+    * List Experiments,
+    * Select ovenbirds, click Get Grids button below
+    * In Get Grids dialog …
+    * Select OneDegree, check that it says Stage=Calculate, Status=completed, then click Get Grid in the left column to download the grid into your workspace and add it to QGIS canvas
+    * (Tip) If you dismiss this dialog, you can return to it by choosing the menu options LmRAD:Range and Diversity → Current Experiment →Access Grids
+    * Select the OneDegree  in the QGIS canvas, then Click the Get Statistics button 
+
+
+
 1. Create a new experiment
     * Lifemapper (top menu) → LmRAD: Range and Diversity → New Experiment
     * Define Experiment Projection: use 4326, which is basic Geographic Projection (also known as Latitude/Longitude) 
@@ -69,10 +80,3 @@
 
 
 1. Explore an existing experiment
-    * List Experiments,
-    * Select African_Mammals, click Get Grids button below
-    * In Get Grids dialog …
-    * Select Fifty_Five_Km_Grid, check that it says Stage=Calculate, Status=completed, then click Get Grid in the left column to download the grid into your workspace and add it to QGIS canvas
-    * (Tip) If you dismiss this dialog, you can return to it by choosing the menu options LmRAD:Range and Diversity → Current Experiment →Access Grids
-    * Select the Fifty_Five_Km_Grid  in the QGIS canvas, then Click the Get Statistics button 
-
